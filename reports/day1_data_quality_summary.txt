@@ -1,0 +1,13 @@
+DAY 1 — DATA QUALITY SUMMARY
+============================================================
+
+fund_master codes  : 40
+nav_history codes  : 40
+Matched codes      : 40 (100.0%)
+Missing from nav   : 0
+Extra in nav       : 0
+
+
+============================================================
+CONCLUSION:
+  ✓ All fund_master codes present in nav_history. Data is consistent.
